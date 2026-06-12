@@ -1,0 +1,2 @@
+documents,queries,categories,metric_definition
+2500,250,20,hit means at least one retrieved document has the same 20 Newsgroups category as the query
